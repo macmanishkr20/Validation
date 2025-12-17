@@ -1,0 +1,296 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Validations\\Validations.csproj": {}
+  },
+  "projects": {
+    "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\Common.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\Common.csproj",
+        "projectName": "Common",
+        "projectPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\Common.csproj",
+        "packagesPath": "C:\\Users\\nehalgupta6\\.nuget\\packages\\",
+        "outputPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\nehalgupta6\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "NPOI": {
+              "target": "Package",
+              "version": "[2.7.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\DomainModels\\DomainModels.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\DomainModels\\DomainModels.csproj",
+        "projectName": "DomainModels",
+        "projectPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\DomainModels\\DomainModels.csproj",
+        "packagesPath": "C:\\Users\\nehalgupta6\\.nuget\\packages\\",
+        "outputPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\DomainModels\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\nehalgupta6\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\Common.csproj": {
+                "projectPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\Common.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "NPOI": {
+              "target": "Package",
+              "version": "[2.7.5, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\MetadataStore\\MetadataStore.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\MetadataStore\\MetadataStore.csproj",
+        "projectName": "MetadataStore",
+        "projectPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\MetadataStore\\MetadataStore.csproj",
+        "packagesPath": "C:\\Users\\nehalgupta6\\.nuget\\packages\\",
+        "outputPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\MetadataStore\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\nehalgupta6\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\Common.csproj": {
+                "projectPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\Common.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "NPOI": {
+              "target": "Package",
+              "version": "[2.7.5, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Validations\\Validations.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Validations\\Validations.csproj",
+        "projectName": "Validations",
+        "projectPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Validations\\Validations.csproj",
+        "packagesPath": "C:\\Users\\nehalgupta6\\.nuget\\packages\\",
+        "outputPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Validations\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\nehalgupta6\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\Common.csproj": {
+                "projectPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\Common\\Common.csproj"
+              },
+              "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\DomainModels\\DomainModels.csproj": {
+                "projectPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\DomainModels\\DomainModels.csproj"
+              },
+              "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\MetadataStore\\MetadataStore.csproj": {
+                "projectPath": "C:\\WorkStation\\genri-backend\\Jobs\\Deloitte.GRA.GenRI.Jobs\\ClassLibraries\\MetadataStore\\MetadataStore.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
